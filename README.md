@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @DianaVD98
-- 👀 I’m interested in ... Data Analytics
-- 🌱 I’m currently learning ... The Fundamentals of Data Analytics
-- 💞️ I’m looking to collaborate on ... My learning path so everything is welcome any tips about DATA and how fasinating it is
+- 👀 I’m interested in ... Digital Marketing 
+- 🌱 I’m currently learning ... Claude Code
+- 💞️ I’m looking to collaborate on ... 
 - 📫 How to reach me ... Say Hi
 
 <!---
